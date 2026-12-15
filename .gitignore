@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environment & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Training artifacts & model checkpoints
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.onnx
+*.engine
+
+# Generated output folders
+results/
+figures/
+model_output/
+all_models_output/
+
+# Generated reports / metrics / logs
+comparison_summary.csv
+comparison_accuracy.png
+comparison_macro_f1.png
+error_analysis*.csv
+classification_report*.csv
+metrics_*.json
+training_log*.csv
+*.log
+*.bak
+*.tmp
