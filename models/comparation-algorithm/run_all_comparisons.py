@@ -147,14 +147,14 @@ def generate_comparison_report():
     df_comp.to_csv(csv_out, index=False)
     df_comp.to_json(json_out, orient='records', indent=2)
 
-    print(f"\nRingkasan Perbandingan Performa Algoritma:")
+    print(f"\nRingkasan Performa Model:")
     print(df_comp.to_string(index=False))
     print(f"\nData disimpan di:\n  - CSV : {csv_out}\n  - JSON: {json_out}")
 
     # Plot Bar Chart Comparisons
     plt.figure(figsize=(10, 5))
     sns.barplot(data=df_comp, x='Model', y='Macro_F1', hue='Target', palette='viridis')
-    plt.title('Perbandingan Macro F1-Score Antar Algoritma (Bab IV)', fontsize=12, fontweight='bold')
+    plt.title('Perbandingan Macro F1-Score', fontsize=12, fontweight='bold')
     plt.ylabel('Macro F1-Score')
     plt.ylim(0, 1.05)
     plt.grid(axis='y', linestyle='--', alpha=0.7)
@@ -173,7 +173,7 @@ def generate_comparison_report():
 
     plt.figure(figsize=(10, 5))
     sns.barplot(data=df_comp, x='Model', y='Accuracy', hue='Target', palette='magma')
-    plt.title('Perbandingan Accuracy Antar Algoritma (Bab IV)', fontsize=12, fontweight='bold')
+    plt.title('Perbandingan Accuracy', fontsize=12, fontweight='bold')
     plt.ylabel('Accuracy')
     plt.ylim(0, 1.05)
     plt.grid(axis='y', linestyle='--', alpha=0.7)
